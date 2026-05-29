@@ -1,0 +1,38 @@
+frontend 
+ --- npm create vite@latest
+ ---npm install react react-dom socket.io-client
+ ---npm install -D vite @vitejs/plugin-react
+
+ ---npm run dev
+ | Package                | Purpose                               |
+| ---------------------- | ------------------------------------- |
+| `react`                | UI library                            |
+| `react-dom`            | Renders React in browser              |
+| `socket.io-client`     | Connects frontend to Socket.io server |
+| `vite`                 | Fast build/dev server                 |
+| `@vitejs/plugin-react` | React support for Vite                |
+
+
+backend 
+    ---npm init -y
+    ---npm install express cors socket.io
+    ---node server.js
+    | Package     | Purpose    
+| ----------- | ------------ |
+| `express`   | Web framework for Node.js |
+| `cors`      | Middleware for Cross-Origin Resource Sharing |
+| `socket.io` | Real-time communication library |
+  
+ --npm start ---((node server.js))
+
+
+
+
+cd backend
+npm install
+npm start
+
+
+cd frontend
+npm install
+npm run dev

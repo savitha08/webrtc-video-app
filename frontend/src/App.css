@@ -1,0 +1,50 @@
+/* src/App.css */
+
+body {
+  margin: 0;
+  padding: 0;
+  background: #111;
+  color: white;
+  font-family: Arial;
+}
+
+.container {
+  text-align: center;
+  padding: 20px;
+}
+
+.video-container {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.video {
+  width: 400px;
+  height: 300px;
+  background: black;
+  border-radius: 10px;
+}
+
+.buttons {
+  margin-top: 20px;
+}
+
+button {
+  padding: 10px 20px;
+  margin: 10px;
+  cursor: pointer;
+}
+
+.chat-box {
+  margin-top: 30px;
+}
+
+.messages {
+  height: 150px;
+  overflow-y: auto;
+  border: 1px solid gray;
+  padding: 10px;
+  margin-bottom: 10px;
+}
